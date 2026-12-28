@@ -1985,8 +1985,8 @@ a {
 /* Floating Buttons */
 .back-to-top {
   position: fixed;
-  bottom: 1.25rem;
-  right: 1rem;
+  bottom: 1.75rem;
+  right: 1.5rem;
   background-color: var(--primary);
   color: white;
   width: 54px;
@@ -2018,8 +2018,8 @@ a {
 
 .whatsapp-float {
   position: fixed;
-  bottom: 5.25rem;
-  right: 1rem;
+  bottom: 6.5rem;
+  right: 1.5rem;
   background-color: #25D366;
   color: white;
   width: 54px;
@@ -2042,15 +2042,15 @@ a {
 
 @media (max-width: 768px) {
   .back-to-top {
-    bottom: 1rem;
-    right: 0.75rem;
+    bottom: 1.5rem;
+    right: 1.25rem;
     width: 48px;
     height: 48px;
     font-size: 1.2rem;
   }
   .whatsapp-float {
-    bottom: 4.65rem;
-    right: 0.75rem;
+    bottom: 5.9rem;
+    right: 1.25rem;
     width: 48px;
     height: 48px;
     font-size: 1.45rem;
@@ -2807,21 +2807,21 @@ a {
     font-size: 0.8rem !important;
   }
 
-  /* === Floating Buttons: Larger & Edge-Aligned === */
+  /* === Floating Buttons: Larger, Spaced & Clear of Corner === */
   .whatsapp-float {
     width: 46px !important;
     height: 46px !important;
     font-size: 1.4rem !important;
-    bottom: 4.3rem !important;
-    right: 0.55rem !important;
+    bottom: 5.75rem !important;
+    right: 1.15rem !important;
   }
 
   .back-to-top {
     width: 46px !important;
     height: 46px !important;
     font-size: 1.15rem !important;
-    bottom: 0.85rem !important;
-    right: 0.55rem !important;
+    bottom: 1.5rem !important;
+    right: 1.15rem !important;
   }
 
   /* === SERVICES PAGE: Premium ECE badge inside title === */
@@ -5262,8 +5262,8 @@ body.modal-open {
 /* ── Floating Latest Updates Launcher & Popover Panel ── */
 .updates-float-btn {
   position: fixed;
-  bottom: 9.25rem;
-  right: 1rem;
+  bottom: 11.25rem;
+  right: 1.5rem;
   width: 54px;
   height: 54px;
   border-radius: 50%;
@@ -5432,8 +5432,8 @@ body.modal-open {
 
 @media (max-width: 768px) {
   .updates-float-btn {
-    bottom: 8.3rem;
-    right: 0.75rem;
+    bottom: 10.3rem;
+    right: 1.25rem;
     width: 48px;
     height: 48px;
     font-size: 1.2rem;
@@ -5441,7 +5441,7 @@ body.modal-open {
   .updates-float-panel {
     left: 0.75rem;
     right: 0.75rem;
-    bottom: 11.8rem;
+    bottom: 14rem;
     width: auto;
     max-height: 66vh;
   }
@@ -5452,8 +5452,8 @@ body.modal-open {
     width: 46px !important;
     height: 46px !important;
     font-size: 1.15rem !important;
-    bottom: 7.75rem !important;
-    right: 0.55rem !important;
+    bottom: 10rem !important;
+    right: 1.15rem !important;
   }
   .updates-float-badge {
     min-width: 19px;
@@ -5463,10 +5463,10 @@ body.modal-open {
     right: -4px;
   }
   .updates-float-panel {
-    left: 0.65rem;
-    right: 0.65rem;
-    bottom: 11.2rem;
-    max-height: 66vh;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 13.8rem;
+    max-height: 65vh;
   }
 }
 
