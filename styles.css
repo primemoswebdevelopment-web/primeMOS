@@ -1985,17 +1985,17 @@ a {
 /* Floating Buttons */
 .back-to-top {
   position: fixed;
-  bottom: 2rem;
-  right: 2rem;
+  bottom: 1.25rem;
+  right: 1rem;
   background-color: var(--primary);
   color: white;
-  width: 48px;
-  height: 48px;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   cursor: pointer;
   opacity: 0;
   visibility: hidden;
@@ -2018,17 +2018,17 @@ a {
 
 .whatsapp-float {
   position: fixed;
-  bottom: 5.5rem;
-  right: 2rem;
+  bottom: 5.25rem;
+  right: 1rem;
   background-color: #25D366;
   color: white;
-  width: 48px;
-  height: 48px;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  font-size: 1.65rem;
   cursor: pointer;
   box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
   z-index: 99;
@@ -2042,18 +2042,18 @@ a {
 
 @media (max-width: 768px) {
   .back-to-top {
-    bottom: 1.5rem;
-    right: 1.5rem;
-    width: 42px;
-    height: 42px;
-    font-size: 1.1rem;
+    bottom: 1rem;
+    right: 0.75rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
   }
   .whatsapp-float {
-    bottom: 4.8rem;
-    right: 1.5rem;
-    width: 42px;
-    height: 42px;
-    font-size: 1.3rem;
+    bottom: 4.65rem;
+    right: 0.75rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.45rem;
   }
 }
 
@@ -2807,21 +2807,21 @@ a {
     font-size: 0.8rem !important;
   }
 
-  /* === Floating Buttons: Smaller === */
+  /* === Floating Buttons: Larger & Edge-Aligned === */
   .whatsapp-float {
-    width: 38px !important;
-    height: 38px !important;
-    font-size: 1.15rem !important;
-    bottom: 4.5rem !important;
-    right: 1rem !important;
+    width: 46px !important;
+    height: 46px !important;
+    font-size: 1.4rem !important;
+    bottom: 4.3rem !important;
+    right: 0.55rem !important;
   }
 
   .back-to-top {
-    width: 38px !important;
-    height: 38px !important;
-    font-size: 1rem !important;
-    bottom: 1rem !important;
-    right: 1rem !important;
+    width: 46px !important;
+    height: 46px !important;
+    font-size: 1.15rem !important;
+    bottom: 0.85rem !important;
+    right: 0.55rem !important;
   }
 
   /* === SERVICES PAGE: Premium ECE badge inside title === */
@@ -5262,10 +5262,10 @@ body.modal-open {
 /* ── Floating Latest Updates Launcher & Popover Panel ── */
 .updates-float-btn {
   position: fixed;
-  bottom: 9rem;
-  right: 2rem;
-  width: 48px;
-  height: 48px;
+  bottom: 9.25rem;
+  right: 1rem;
+  width: 54px;
+  height: 54px;
   border-radius: 50%;
   background: #0f172a;
   color: #ffffff;
@@ -5273,7 +5273,7 @@ body.modal-open {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.15rem;
+  font-size: 1.35rem;
   cursor: pointer;
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
   z-index: 1001;
@@ -5432,16 +5432,16 @@ body.modal-open {
 
 @media (max-width: 768px) {
   .updates-float-btn {
-    bottom: 8.1rem;
-    right: 1.5rem;
-    width: 42px;
-    height: 42px;
-    font-size: 1rem;
+    bottom: 8.3rem;
+    right: 0.75rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.2rem;
   }
   .updates-float-panel {
-    left: 0.85rem;
-    right: 0.85rem;
-    bottom: 11.4rem;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 11.8rem;
     width: auto;
     max-height: 66vh;
   }
@@ -5449,23 +5449,23 @@ body.modal-open {
 
 @media (max-width: 480px) {
   .updates-float-btn {
-    width: 38px !important;
-    height: 38px !important;
-    font-size: 0.95rem !important;
-    bottom: 7.5rem !important;
-    right: 1rem !important;
+    width: 46px !important;
+    height: 46px !important;
+    font-size: 1.15rem !important;
+    bottom: 7.75rem !important;
+    right: 0.55rem !important;
   }
   .updates-float-badge {
-    min-width: 17px;
-    height: 17px;
-    font-size: 0.62rem;
+    min-width: 19px;
+    height: 19px;
+    font-size: 0.66rem;
     top: -4px;
     right: -4px;
   }
   .updates-float-panel {
-    left: 0.75rem;
-    right: 0.75rem;
-    bottom: 10.6rem;
+    left: 0.65rem;
+    right: 0.65rem;
+    bottom: 11.2rem;
     max-height: 66vh;
   }
 }
